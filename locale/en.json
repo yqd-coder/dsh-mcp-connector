@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "MCP connector",
+    "description": "Configure MCP servers (URL and optional bearer token) from a settings page and connect them through the built-in MCP manager.",
+    "detail": "docs/DETAIL.md"
+  },
+  "page": {
+    "title": "MCP servers",
+    "subtitle": "Servers configured here connect through the MCP manager; their tools appear as mcp__<name>__<tool>.",
+    "add": "Add server",
+    "empty": "No MCP servers configured yet.",
+    "emptyHint": "Add a server with its URL and, optionally, a bearer token.",
+    "name": "Name",
+    "url": "URL",
+    "token": "Bearer token",
+    "tokenOptional": "Optional; leave empty to connect without authentication.",
+    "tokenConfigured": "Configured",
+    "tokenNotConfigured": "Not configured",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "remove": "Remove",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "statusConnected": "Connected",
+    "statusConnecting": "Connecting",
+    "statusDisconnected": "Disconnected",
+    "statusFailed": "Failed",
+    "statusDisabled": "Off",
+    "statusUnknown": "Unknown",
+    "problems": {
+      "name-invalid": "The name must match [A-Za-z0-9_-]{1,32}.",
+      "name-taken": "Another server already uses this name.",
+      "url-invalid": "The URL must be an http(s) address.",
+      "url-missing": "The URL is required.",
+      "manager-missing": "The built-in MCP manager is unavailable in this profile.",
+      "credentials-missing": "The credentials service is unavailable; tokens cannot be stored.",
+      "save-failed": "Saving failed."
+    },
+    "errors": {
+      "load-failed": "Could not load the server list."
+    }
+  }
+}

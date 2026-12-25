@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-mcp-connector
+      name: '@local/dsh-mcp-connector'
+      config:
+        servers: {}

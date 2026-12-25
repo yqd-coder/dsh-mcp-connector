@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "MCP 连接器",
+    "description": "在设置页面配置 MCP 服务器（地址与可选的 Bearer 密钥），并通过内置 MCP 管理器连接。",
+    "detail": "docs/DETAIL.md"
+  },
+  "page": {
+    "title": "MCP 服务器",
+    "subtitle": "此处配置的服务器通过 MCP 管理器连接，其工具以 mcp__<名称>__<工具> 的形式出现。",
+    "add": "添加服务器",
+    "empty": "尚未配置 MCP 服务器。",
+    "emptyHint": "添加一个服务器，填写地址并可选地填写 Bearer 密钥。",
+    "name": "名称",
+    "url": "地址",
+    "token": "Bearer 密钥",
+    "tokenOptional": "可选；留空则以无认证方式连接。",
+    "tokenConfigured": "已配置",
+    "tokenNotConfigured": "未配置",
+    "save": "保存",
+    "cancel": "取消",
+    "edit": "编辑",
+    "remove": "移除",
+    "enabled": "已启用",
+    "disabled": "已停用",
+    "statusConnected": "已连接",
+    "statusConnecting": "连接中",
+    "statusDisconnected": "已断开",
+    "statusFailed": "失败",
+    "statusDisabled": "已停用",
+    "statusUnknown": "未知",
+    "problems": {
+      "name-invalid": "名称须匹配 [A-Za-z0-9_-]{1,32}。",
+      "name-taken": "已有其他服务器使用此名称。",
+      "url-invalid": "地址必须是 http(s) 地址。",
+      "url-missing": "必须填写地址。",
+      "manager-missing": "当前 profile 中内置 MCP 管理器不可用。",
+      "credentials-missing": "凭据服务不可用，无法存储密钥。",
+      "save-failed": "保存失败。"
+    },
+    "errors": {
+      "load-failed": "无法加载服务器列表。"
+    }
+  }
+}
